@@ -1,6 +1,6 @@
 from PyQt6.QtWidgets import QFileDialog, QMessageBox
 from PyQt6.QtCore import QSettings
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 import os
 
 

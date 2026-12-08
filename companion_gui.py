@@ -5,7 +5,7 @@ from PyQt6.QtWidgets import QMainWindow, QWidget, QPushButton, \
     QDialog, QLabel, QMessageBox
 from PyQt6.QtCore import pyqtSlot, pyqtSignal, QSettings, Qt, QDate
 import xlwings as xw
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 from companion_btns.open_pdf import select_pdf, open_pdf
 from companion_btns.open_excel import open_excel

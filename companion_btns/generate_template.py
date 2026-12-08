@@ -1,5 +1,5 @@
 from PyQt6.QtWidgets import QMessageBox
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 import shutil
 import os
 
